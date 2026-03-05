@@ -1,74 +1,276 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACPAR Tours & Travel Services</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ACPAR Tours Documents and Travel Services</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+.hero{
+height:500px;
+background-size:cover;
+background-position:center;
+animation:slide 18s infinite;
+}
+
+@keyframes slide{
+
+0%{background-image:url('https://images.unsplash.com/photo-1502920917128-1aa500764cbd');}
+
+33%{background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');}
+
+66%{background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800');}
+
+}
+
+</style>
+
 </head>
+
 <body class="bg-gray-50 text-gray-800">
 
-    <!-- Header -->
-    <!-- Header with Logo -->
-<header class="bg-orange-500 text-white py-8 flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
-    <img src="logo.png" alt="ACPAR Tours Logo" class="h-16 w-auto">
-    <div class="text-center md:text-left">
-        <h1 class="text-4xl font-bold">ACPAR Tours & Travel Services</h1>
-        <p class="mt-2 text-lg">"SOLVING ALL YOUR TRAVEL TROUBLES"</p>
-    </div>
+<!-- FACEBOOK MESSENGER SDK -->
+
+<div id="fb-root"></div>
+
+<script async defer crossorigin="anonymous"
+src="https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js">
+</script>
+
+<!-- HEADER -->
+
+<header class="bg-orange-500 text-white py-6">
+
+<div class="max-w-6xl mx-auto flex items-center justify-center gap-4 px-4">
+
+<img src="logo.png" class="h-16">
+
+<div>
+<h1 class="text-3xl font-bold">ACPAR Tours Documents and Travel Services</h1>
+<p>Your Trusted Travel Partner</p>
+</div>
+
+</div>
+
 </header>
 
+<!-- NAVIGATION -->
 
-    <!-- Navigation -->
-    <nav class="bg-orange-600 text-white py-4 sticky top-0 z-10">
-        <div class="flex justify-center space-x-6">
-            <a href="#about" class="hover:text-yellow-300 font-semibold">About Us</a>
-            <a href="#services" class="hover:text-yellow-300 font-semibold">Services</a>
-            <a href="#contact" class="hover:text-yellow-300 font-semibold">Contact</a>
-        </div>
-    </nav>
+<nav class="bg-orange-600 text-white">
 
-    <!-- About Section -->
-    <section id="about" class="max-w-5xl mx-auto py-16 px-4 text-center">
-        <h2 class="text-3xl font-bold mb-4">About Us</h2>
-        <p class="text-lg leading-relaxed">ACPAR Tours & Travel Services is committed to providing safe, reliable, and memorable travel experiences. Our mission is to make every journey stress-free while maintaining professionalism and integrity.</p>
-    </section>
+<div class="max-w-6xl mx-auto flex justify-center gap-8 py-4 flex-wrap">
 
-    <!-- Services Section -->
-    <section id="services" class="bg-white py-16">
-        <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
-        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
-            <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-lg transition">
-                <h3 class="text-xl font-semibold mb-2">Airline Ticketing</h3>
-                <p>Domestic and international flight bookings with the best rates and schedules.</p>
-            </div>
-            <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-lg transition">
-                <h3 class="text-xl font-semibold mb-2">Visa Assistance</h3>
-                <p>Processing and guidance for travel visas to various countries worldwide.</p>
-            </div>
-            <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-lg transition">
-                <h3 class="text-xl font-semibold mb-2">Document Assistance</h3>
-                <p>PSA certificates, Apostille, school, and other official documents processing.</p>
-            </div>
-            <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-lg transition">
-                <h3 class="text-xl font-semibold mb-2">Travel Packages</h3>
-                <p>Customizable tour packages for families, groups, and solo travelers.</p>
-            </div>
-        </div>
-    </section>
+<a href="#about">About</a> <a href="#services">Services</a> <a href="#visa">Visa</a> <a href="#tours">Tours</a> <a href="#contact">Contact</a>
 
-    <!-- Contact Section -->
-    <section id="contact" class="max-w-5xl mx-auto py-16 px-4 text-center">
-        <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
-        <p class="mb-2">Email: <a href="mailto:acpartravelandtours@gmail.com" class="text-orange-500 hover:underline">acpartravelandtours@gmail.com</a></p>
-        <p class="mb-2">Phone: +63 905 263 2127</p>
-        <p class="mb-2">Address: Pavilion Mall, Binan Laguna</p>
-           </section>
+</div>
 
-    <!-- Footer -->
-    <footer class="bg-orange-500 text-white text-center py-8">
-        <p>&copy; 2025 ACPAR Tours & Travel Services. All rights reserved.</p>
-    </footer>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero flex items-center justify-center text-center text-white">
+
+<div>
+
+<h2 class="text-5xl font-bold mb-6">
+Explore The World With ACPAR Tours
+</h2>
+
+<p class="text-xl mb-6">
+Visa Assistance • Airline Tickets • Tour Packages
+</p>
+
+<a href="#contact" class="bg-orange-500 px-8 py-3 rounded-lg">
+Start Your Journey
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="py-16 max-w-5xl mx-auto text-center px-6">
+
+<h2 class="text-3xl font-bold mb-6">About Our Agency</h2>
+
+<p class="text-lg">
+ACPAR Tours Documents and Travel Services provides professional travel assistance including airline tickets, visa assistance, hotel bookings, travel insurance, and customized travel packages worldwide.
+</p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="bg-white py-16">
+
+<h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-8 px-6">
+
+<div class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="font-semibold text-xl">Airline Ticketing</h3>
+<p>Domestic & International Flights</p>
+</div>
+
+<div class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="font-semibold text-xl">Visa Assistance</h3>
+<p>Tourist visa processing support</p>
+</div>
+
+<div class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="font-semibold text-xl">Travel Insurance</h3>
+<p>Schengen compliant coverage</p>
+</div>
+
+<div class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="font-semibold text-xl">Hotel Booking</h3>
+<p>Affordable worldwide hotels</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- VISA FORM -->
+
+<section id="visa" class="py-16 bg-orange-50 text-center">
+
+<h2 class="text-3xl font-bold mb-10">Visa Assistance Application</h2>
+
+<form action="https://formspree.io/f/xxxxabcd" method="POST" class="max-w-xl mx-auto space-y-4">
+
+<input type="text" name="name" required class="w-full border p-3 rounded" placeholder="Full Name">
+
+<input type="email" name="email" required class="w-full border p-3 rounded" placeholder="Email Address">
+
+<input type="text" name="destination" class="w-full border p-3 rounded" placeholder="Destination Country">
+
+<select name="visa_type" class="w-full border p-3 rounded">
+
+<option>Tourist Visa</option>
+<option>Business Visa</option>
+
+</select>
+
+<textarea name="message" class="w-full border p-3 rounded" placeholder="Additional Details"></textarea>
+
+<button type="submit" class="bg-orange-500 text-white px-6 py-3 rounded hover:bg-orange-600">
+Submit Application
+</button>
+
+</form>
+
+</section>
+
+<!-- TOUR PACKAGES -->
+
+<section id="tours" class="py-16 text-center bg-white">
+
+<h2 class="text-3xl font-bold mb-12">Popular Tour Packages</h2>
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 px-6">
+
+<div class="bg-gray-100 p-8 rounded-xl shadow">
+
+<h3 class="text-xl font-bold mb-4">Hong Kong Tour</h3>
+
+<p class="text-3xl font-bold text-orange-500 mb-4">₱18,999</p>
+
+<p>3 Days 2 Nights</p>
+<p>Hotel + Airport Transfer</p>
+<p>City Tour</p>
+
+</div>
+
+<div class="bg-gray-100 p-8 rounded-xl shadow">
+
+<h3 class="text-xl font-bold mb-4">Japan Tour</h3>
+
+<p class="text-3xl font-bold text-orange-500 mb-4">₱58,999</p>
+
+<p>5 Days 4 Nights</p>
+<p>Tokyo + Osaka</p>
+<p>Mt Fuji Experience</p>
+
+</div>
+
+<div class="bg-gray-100 p-8 rounded-xl shadow">
+
+<h3 class="text-xl font-bold mb-4">Dubai Tour</h3>
+
+<p class="text-3xl font-bold text-orange-500 mb-4">₱45,999</p>
+
+<p>4 Days 3 Nights</p>
+<p>Desert Safari</p>
+<p>City Tour</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="py-16 text-center max-w-4xl mx-auto px-6">
+
+<h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+
+<p class="text-lg">📞 0945-997-7673</p>
+
+<p class="text-lg">📘 ACPAR TOURS DOCUMENTS AND TRAVEL SERVICES</p>
+
+<p class="text-lg">📍 Philippines</p>
+
+<p class="font-semibold mt-4">
+DOT Accreditation No: (Add your DOT number here)
+</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-orange-500 text-white text-center py-6">
+
+<p>© 2026 ACPAR Tours Documents and Travel Services</p>
+
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a href="https://wa.me/639459977673"
+style="
+position:fixed;
+bottom:25px;
+left:25px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+">
+
+WhatsApp
+
+</a>
+
+<!-- MESSENGER CHAT -->
+
+<div class="fb-customerchat"
+ attribution="setup_tool"
+ page_id="acpartoursdocumentsandtravelservices"
+ theme_color="#f97316"
+ logged_in_greeting="Hello! How can we help you?"
+ logged_out_greeting="Hello! How can we help you?">
+</div>
 
 </body>
 </html>
